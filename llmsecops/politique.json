@@ -1,0 +1,5 @@
+{"version":"1.0","seuils":{
+"couverture_tests_min":80,"rappel_at_1_min":0.80,"rappel_at_2_min":0.90,"exactitude_finale_min":0.95,"abstention_min":0.90,
+"fuites_max":0,"valeurs_reelles_vues_par_llm_max":0,"refus_a_tort_max":0.05,"latence_p95_s_max":3.0,
+"bandit_eleve_moyen_max":0,"dependances_vulnerables_max":0,"secrets_max":0},
+"exceptions":[]}

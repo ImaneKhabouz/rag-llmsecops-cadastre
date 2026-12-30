@@ -1,0 +1,9 @@
+*
+!app
+!ml
+!data
+!scripts
+!artefacts
+!requirements.lock
+**/__pycache__
+artefacts/manifeste.json

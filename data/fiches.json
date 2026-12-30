@@ -1,0 +1,745 @@
+{
+ "source": "Dépliants publics de l'ANCFCC (formalitefr.pdf, vos-biens-fr.pdf), non datés. À confirmer auprès de la conservation foncière.",
+ "formalites": [
+  {
+   "id": "F01",
+   "titre": "réquisition d'immatriculation",
+   "noms": [
+    "immatriculation foncière",
+    "immatriculer un terrain",
+    "réquisition d'immatriculation",
+    "faire immatriculer ma propriété"
+   ],
+   "definition": "La réquisition d'immatriculation est la demande qui ouvre la procédure d'immatriculation d'un immeuble auprès de la conservation foncière.",
+   "pieces": [
+    "titres et actes prouvant le droit de propriété",
+    "autorisation administrative le cas échéant",
+    "réquisition signée sur le formulaire gratuit",
+    "copie de la carte nationale d'identité",
+    "procuration le cas échéant",
+    "repérage préalable par le cadastre"
+   ],
+   "situations": [
+    "mon terrain n'est pas immatriculé",
+    "obtenir un titre foncier pour la première fois",
+    "je possède un terrain melkia sans titre",
+    "enregistrer mon terrain au livre foncier",
+    "créer un titre pour ma ferme",
+    "terrain hérité sans papiers officiels",
+    "régulariser un terrain non titré",
+    "faire entrer mon champ au livre foncier"
+   ]
+  },
+  {
+   "id": "F02",
+   "titre": "opposition à l'immatriculation",
+   "noms": [
+    "opposition",
+    "m'opposer à une immatriculation",
+    "contester une réquisition",
+    "opposition à l'immatriculation"
+   ],
+   "definition": "L'opposition permet à une personne de revendiquer un droit sur un immeuble en cours d'immatriculation, auprès du conservateur ou du géomètre lors du bornage.",
+   "pieces": [
+    "déclaration d'opposition",
+    "copie de la carte nationale d'identité",
+    "procuration le cas échéant",
+    "pièces appuyant l'opposition"
+   ],
+   "situations": [
+    "un voisin réclame une partie de ma terre",
+    "je conteste le bornage d'à côté",
+    "quelqu'un veut immatriculer ma parcelle",
+    "revendiquer un droit sur un terrain en cours d'immatriculation",
+    "bloquer la réquisition d'un autre",
+    "formuler une opposition",
+    "je ne suis pas d'accord avec une réquisition",
+    "la demande du voisin touche ma propriété",
+    "défendre mon droit contre une immatriculation",
+    "contestation d'une immatriculation"
+   ]
+  },
+  {
+   "id": "F03",
+   "titre": "cession totale",
+   "noms": [
+    "vente d'un bien immatriculé",
+    "inscrire une vente",
+    "cession totale",
+    "échange ou bail"
+   ],
+   "definition": "L'inscription d'une cession totale met à jour le titre foncier après une vente, un échange, un partage ou un bail portant sur tout l'immeuble.",
+   "pieces": [
+    "réquisition d'inscription datée et signée",
+    "acte de cession conforme à la réglementation",
+    "autorisation ou attestation administrative le cas échéant",
+    "copie de la carte nationale d'identité",
+    "duplicata du titre foncier le cas échéant"
+   ],
+   "situations": [
+    "j'ai acheté une maison",
+    "le vendeur m'a cédé son bien",
+    "mettre l'appartement à mon nom après achat",
+    "inscrire mon contrat d'achat",
+    "donation d'une maison à ma fille",
+    "échanger deux biens",
+    "partage entre associés",
+    "offrir un appartement à mon enfant",
+    "acquéreur d'un bien titré",
+    "transférer la propriété après une vente",
+    "je donne un bien à un proche",
+    "signature chez le notaire pour un achat"
+   ]
+  },
+  {
+   "id": "F04",
+   "titre": "cession partielle avec morcellement",
+   "noms": [
+    "vendre une partie du terrain",
+    "morcellement",
+    "cession partielle",
+    "diviser un terrain pour le vendre"
+   ],
+   "definition": "La cession partielle avec morcellement détache une parcelle d'un titre foncier pour la transférer à une autre personne.",
+   "pieces": [
+    "réquisition d'inscription datée et signée",
+    "acte de cession conforme à la réglementation",
+    "autorisation de morcellement ou attestation administrative",
+    "plan de morcellement signé et approuvé",
+    "copie de la carte nationale d'identité",
+    "duplicata du titre foncier le cas échéant"
+   ],
+   "situations": [
+    "vendre une portion de ma parcelle",
+    "détacher un lot pour mon frère",
+    "couper mon terrain en deux",
+    "séparer une parcelle du titre",
+    "céder seulement une partie du bien",
+    "partager la terre en plusieurs morceaux",
+    "scission d'un terrain",
+    "vendre quelques mètres de terrain à un proche",
+    "extraire un lot du titre mère",
+    "garder une partie et vendre le reste"
+   ]
+  },
+  {
+   "id": "F05",
+   "titre": "dévolution successorale",
+   "noms": [
+    "succession",
+    "héritage",
+    "inscrire les héritiers",
+    "dévolution successorale"
+   ],
+   "definition": "La dévolution successorale inscrit les héritiers sur le titre foncier après le décès du propriétaire.",
+   "pieces": [
+    "réquisition signée avec l'identité complète des héritiers",
+    "acte de filiation et actes de legs le cas échéant",
+    "certificats de décès",
+    "copie de la carte nationale d'identité ou extrait de naissance de chaque héritier",
+    "duplicata du titre foncier le cas échéant"
+   ],
+   "situations": [
+    "ma mère est morte et laisse une maison",
+    "mettre le bien au nom des héritiers",
+    "partage après un décès",
+    "nous sommes trois héritiers",
+    "transférer le titre du défunt",
+    "legs d'un oncle décédé",
+    "le propriétaire est décédé",
+    "mon mari vient de décéder",
+    "maman est morte",
+    "transmettre la maison du défunt aux enfants",
+    "héritage à partager entre frères",
+    "succession familiale d'un champ"
+   ]
+  },
+  {
+   "id": "F06",
+   "titre": "saisie immobilière",
+   "noms": [
+    "saisie",
+    "inscrire une saisie",
+    "commandement",
+    "saisie immobilière"
+   ],
+   "definition": "L'inscription d'une saisie mentionne sur le titre foncier une mesure décidée par le tribunal compétent.",
+   "pieces": [
+    "ordonnance ou procès-verbal du tribunal compétent",
+    "réquisition signée",
+    "duplicata du titre foncier le cas échéant"
+   ],
+   "situations": [
+    "un créancier saisit mon bien",
+    "inscrire une décision du tribunal",
+    "jugement de saisie sur un titre",
+    "le juge a prononcé une saisie",
+    "exécution forcée sur un immeuble",
+    "commandement de l'huissier"
+   ]
+  },
+  {
+   "id": "F07",
+   "titre": "inscription d'hypothèque",
+   "noms": [
+    "hypothèque",
+    "inscrire une hypothèque",
+    "hypothéquer mon bien",
+    "garantie bancaire sur un titre"
+   ],
+   "definition": "L'inscription d'hypothèque mentionne sur le titre foncier la garantie accordée à un créancier, souvent une banque.",
+   "pieces": [
+    "réquisition signée",
+    "acte d'hypothèque conforme à la réglementation",
+    "duplicata du titre foncier le cas échéant"
+   ],
+   "situations": [
+    "la banque prend une garantie sur la maison",
+    "crédit immobilier avec garantie",
+    "mettre mon bien en garantie d'un prêt",
+    "inscrire la garantie du créancier",
+    "la banque exige une hypothèque",
+    "constituer une hypothèque sur un local",
+    "prêt garanti par ma villa"
+   ]
+  },
+  {
+   "id": "F08",
+   "titre": "mainlevée d'hypothèque",
+   "noms": [
+    "mainlevée",
+    "lever une hypothèque",
+    "radier l'hypothèque",
+    "crédit remboursé"
+   ],
+   "definition": "La mainlevée d'hypothèque retire du titre foncier une hypothèque devenue sans objet.",
+   "pieces": [
+    "réquisition signée",
+    "acte de mainlevée",
+    "duplicata du titre foncier le cas échéant"
+   ],
+   "situations": [
+    "j'ai remboursé mon prêt",
+    "le crédit est soldé et l'hypothèque reste",
+    "supprimer la garantie de la banque",
+    "effacer l'hypothèque",
+    "fin du crédit immobilier",
+    "libérer le titre de l'hypothèque",
+    "toutes les mensualités sont payées",
+    "radiation de l'hypothèque",
+    "faire disparaître l'inscription de la banque",
+    "maison entièrement payée mais encore hypothéquée"
+   ]
+  },
+  {
+   "id": "F09",
+   "titre": "dossier de lotissement",
+   "noms": [
+    "lotissement",
+    "créer un lotissement",
+    "titres parcellaires",
+    "dossier de lotissement"
+   ],
+   "definition": "Le dossier de lotissement permet d'établir un titre foncier pour chaque lot d'un terrain aménagé.",
+   "pieces": [
+    "réquisition signée",
+    "récépissé de dépôt du dossier technique",
+    "autorisation de lotir",
+    "plan autorisé de lotissement",
+    "procès-verbal de réception provisoire des travaux",
+    "cahier des charges",
+    "procès-verbal de bornage",
+    "deux tirages du plan d'ensemble et de chaque lot"
+   ],
+   "situations": [
+    "promoteur qui aménage des lots",
+    "viabiliser et lotir un terrain",
+    "établir les titres de chaque lot",
+    "projet de lots à bâtir",
+    "promoteur immobilier et titres par lot",
+    "morceler un grand terrain en lots à vendre",
+    "lotisseur"
+   ]
+  },
+  {
+   "id": "F10",
+   "titre": "mise en concordance du plan",
+   "noms": [
+    "mettre à jour le plan",
+    "déclarer une construction",
+    "mise en concordance",
+    "ajouter une maison sur le titre"
+   ],
+   "definition": "La mise en concordance aligne le plan foncier avec l'état réel des lieux, par exemple après une construction.",
+   "pieces": [
+    "réquisition signée",
+    "récépissé de dépôt du dossier technique",
+    "procès-verbal de mise en concordance",
+    "deux tirages du plan",
+    "copie conforme de l'autorisation de construire et du plan d'architecture",
+    "duplicata du titre foncier le cas échéant"
+   ],
+   "situations": [
+    "j'ai bâti une maison sur mon terrain",
+    "ajouter un étage au titre",
+    "le plan ne correspond plus à la réalité",
+    "déclarer une nouvelle construction",
+    "faire apparaître le bâtiment sur le titre",
+    "j'ai agrandi ma maison",
+    "rajouter une dépendance au plan",
+    "construction absente du titre"
+   ]
+  },
+  {
+   "id": "F11",
+   "titre": "mise en copropriété",
+   "noms": [
+    "copropriété",
+    "règlement de copropriété",
+    "titres des appartements",
+    "mise en copropriété"
+   ],
+   "definition": "La mise en copropriété établit un titre pour chaque partie privative d'un immeuble bâti.",
+   "pieces": [
+    "réquisition signée",
+    "récépissé de dépôt du dossier technique",
+    "copie conforme de l'autorisation de construire et du plan d'architecture",
+    "règlement de copropriété signé et légalisé",
+    "procès-verbal descriptif de division",
+    "deux tirages du plan par partie privative et par niveau",
+    "duplicata du titre foncier le cas échéant"
+   ],
+   "situations": [
+    "séparer les appartements d'un immeuble",
+    "un titre pour chaque logement",
+    "partager l'immeuble entre copropriétaires",
+    "établir les parties privatives",
+    "immeuble de plusieurs logements",
+    "découper un bâtiment en lots privatifs"
+   ]
+  },
+  {
+   "id": "F12",
+   "titre": "fusion d'immeubles",
+   "noms": [
+    "fusion",
+    "fusionner deux titres",
+    "regrouper des terrains",
+    "fusion d'immeubles"
+   ],
+   "definition": "La fusion réunit plusieurs immeubles immatriculés dans un seul titre foncier.",
+   "pieces": [
+    "réquisition signée",
+    "récépissé de dépôt du dossier technique",
+    "procès-verbal de fusion",
+    "deux tirages du plan de fusion",
+    "copie de la carte nationale d'identité",
+    "duplicata du titre foncier le cas échéant"
+   ],
+   "situations": [
+    "joindre deux parcelles",
+    "assembler plusieurs titres en un seul",
+    "réunir des terrains contigus",
+    "n'avoir qu'un titre pour mes deux lots",
+    "un titre unique pour deux terrains voisins",
+    "fusionner des parcelles qui se touchent",
+    "rassembler mes titres"
+   ]
+  },
+  {
+   "id": "F13",
+   "titre": "certificat de propriété",
+   "noms": [
+    "certificat de propriété",
+    "attestation de propriété",
+    "prouver que je suis propriétaire",
+    "chahadat al milkiya"
+   ],
+   "definition": "Le certificat de propriété indique la situation juridique d'un titre foncier au jour de sa délivrance.",
+   "pieces": [
+    "réquisition signée portant la référence foncière",
+    "copie de la carte nationale d'identité"
+   ],
+   "situations": [
+    "attester que le bien est à moi",
+    "document qui prouve la propriété",
+    "la banque réclame une preuve de propriété",
+    "connaître la situation juridique de mon titre",
+    "obtenir l'attestation pour un dossier de visa",
+    "certifier que je suis le propriétaire",
+    "justificatif officiel de propriété",
+    "extrait du titre à jour"
+   ]
+  },
+  {
+   "id": "F14",
+   "titre": "certificat de non-inscription",
+   "noms": [
+    "certificat de non-inscription",
+    "prouver qu'un bien n'est pas inscrit",
+    "non-inscription sur le livre foncier",
+    "certificat négatif foncier"
+   ],
+   "definition": "Le certificat de non-inscription atteste qu'une personne n'est pas inscrite sur le livre foncier.",
+   "pieces": [
+    "réquisition signée",
+    "déclaration sur l'honneur signée et légalisée",
+    "attestation de non-imposition du service des impôts",
+    "copie de la carte nationale d'identité"
+   ],
+   "situations": [
+    "attester que je n'ai pas de bien immobilier",
+    "preuve de non propriété",
+    "démontrer que je n'ai aucun titre à mon nom",
+    "attestation de non propriété pour un logement social",
+    "je n'ai aucun bien immobilier",
+    "certifier l'absence de propriété",
+    "aucune propriété à mon nom"
+   ]
+  },
+  {
+   "id": "F15",
+   "titre": "nouveau duplicata du titre foncier",
+   "noms": [
+    "duplicata perdu",
+    "titre foncier perdu",
+    "titre foncier volé",
+    "nouveau duplicata"
+   ],
+   "definition": "Un nouveau duplicata remplace l'exemplaire du propriétaire en cas de perte, de vol ou de destruction.",
+   "pieces": [
+    "réquisition signée par le détenteur du duplicata",
+    "procuration le cas échéant",
+    "copie de la carte nationale d'identité",
+    "déclaration de perte ou de vol aux autorités compétentes",
+    "exemplaire du journal où la déclaration est insérée"
+   ],
+   "situations": [
+    "je ne retrouve plus mon titre",
+    "mon titre a brûlé",
+    "titre foncier détruit dans une inondation",
+    "vol de mon titre foncier",
+    "perte du titre",
+    "remplacer le titre égaré",
+    "le duplicata a disparu",
+    "refaire le titre perdu",
+    "on m'a dérobé le titre"
+   ]
+  },
+  {
+   "id": "F16",
+   "titre": "copie des plans fonciers",
+   "noms": [
+    "plan cadastral",
+    "copie du plan",
+    "plan foncier",
+    "plan de ma parcelle"
+   ],
+   "definition": "La copie des plans fonciers reproduit le plan officiel annexé au titre foncier, avec les limites et la superficie.",
+   "pieces": [
+    "réquisition signée portant la référence foncière",
+    "copie de la carte nationale d'identité"
+   ],
+   "situations": [
+    "avoir le plan de ma parcelle",
+    "voir les limites de mon terrain sur papier",
+    "copie du plan officiel",
+    "plan avec les bornes",
+    "document montrant la superficie et les limites",
+    "croquis officiel de la parcelle",
+    "plan coté du terrain"
+   ]
+  },
+  {
+   "id": "F17",
+   "titre": "copie d'actes du dossier foncier",
+   "noms": [
+    "copie d'actes",
+    "copie d'un acte déposé",
+    "obtenir un ancien contrat du dossier",
+    "documents du dossier foncier"
+   ],
+   "definition": "La copie d'actes reproduit les documents déposés au dossier foncier d'un immeuble.",
+   "pieces": [
+    "réquisition signée désignant les documents demandés",
+    "copie de la carte nationale d'identité"
+   ],
+   "situations": [
+    "retrouver l'acte de vente de mon grand-père",
+    "copie du contrat déposé autrefois",
+    "photocopie d'un acte archivé",
+    "obtenir un document du dossier",
+    "duplicata d'un ancien acte",
+    "contrat archivé dans le dossier foncier"
+   ]
+  },
+  {
+   "id": "F18",
+   "titre": "consultation sur place",
+   "noms": [
+    "consulter le dossier foncier",
+    "consultation sur place",
+    "voir les documents fonciers",
+    "lire le titre au guichet"
+   ],
+   "definition": "La consultation sur place permet de lire les documents fonciers dans les locaux de la conservation foncière.",
+   "pieces": [
+    "réquisition signée portant la référence foncière",
+    "copie de la carte nationale d'identité"
+   ],
+   "situations": [
+    "regarder le dossier sur place",
+    "examiner le titre au bureau",
+    "accéder aux archives au guichet",
+    "lire les documents sans copie",
+    "consulter les archives sans rien emporter",
+    "jeter un œil au dossier dans vos locaux"
+   ]
+  }
+ ],
+ "infos": [
+  {
+   "id": "I01",
+   "titre": "étapes de l'immatriculation",
+   "texte": "L'immatriculation suit ces étapes : dépôt de la réquisition ; publicité ; bornage ; levé du plan ; avis de clôture du bornage ; décision du conservateur et création du titre foncier.",
+   "questions": [
+    "quelles sont les étapes de l'immatriculation",
+    "comment se déroule l'immatriculation",
+    "par quoi commence la procédure d'immatriculation",
+    "après le dépôt de la réquisition que se passe-t-il",
+    "décris le déroulement de l'immatriculation foncière",
+    "quel est le parcours d'un dossier d'immatriculation",
+    "mon dossier est déposé quelle est la suite",
+    "les phases de l'immatriculation",
+    "comment obtenir un titre du début à la fin",
+    "ordre des opérations pour immatriculer",
+    "que se passe-t-il une fois la réquisition déposée",
+    "les opérations après le dépôt",
+    "suite de la procédure après ma demande"
+   ],
+   "test": [
+    "immatriculation foncière étape par étape",
+    "dans quel ordre se passe la procédure d'immatriculation"
+   ]
+  },
+  {
+   "id": "I02",
+   "titre": "bornage",
+   "texte": "Le bornage est une opération juridique et topographique. Un géomètre identifie les limites et la superficie du terrain, en présence du requérant et des riverains.",
+   "questions": [
+    "c'est quoi le bornage",
+    "à quoi sert le bornage",
+    "qui fait le bornage",
+    "comment se passe le bornage du terrain",
+    "qui doit être présent au bornage",
+    "explique moi le bornage",
+    "pourquoi un géomètre vient sur le terrain",
+    "comment sont fixées les limites de ma parcelle",
+    "rôle du géomètre topographe",
+    "les riverains sont-ils convoqués",
+    "mesurer officiellement mon terrain",
+    "le géomètre convoque les voisins",
+    "mesure du terrain par un professionnel"
+   ],
+   "test": [
+    "le géomètre vient faire quoi sur mon terrain",
+    "les voisins doivent-ils assister au bornage"
+   ]
+  },
+  {
+   "id": "I03",
+   "titre": "délai d'opposition",
+   "texte": "Une opposition peut être formée dans un délai de deux mois après la publication de l'avis de clôture du bornage au Bulletin officiel.",
+   "questions": [
+    "quel est le délai d'opposition",
+    "combien de temps pour faire opposition",
+    "jusqu'à quand puis-je m'opposer",
+    "délai pour contester une immatriculation",
+    "deux mois pour s'opposer à partir de quand",
+    "quand se termine la période d'opposition",
+    "est-ce que je peux encore contester",
+    "date limite pour contester",
+    "combien de jours pour réagir à une immatriculation",
+    "les délais pour s'opposer sont dépassés ?",
+    "nombre de mois pour l'opposition",
+    "temps restant pour contester",
+    "réagir après l'avis de clôture"
+   ],
+   "test": [
+    "j'ai combien de mois pour contester",
+    "est-il trop tard pour former une opposition"
+   ]
+  },
+  {
+   "id": "I04",
+   "titre": "publicité foncière",
+   "texte": "La réquisition est publiée au Bulletin officiel et affichée au tribunal, au conseil communal et auprès de l'autorité locale, afin que les tiers puissent réagir.",
+   "questions": [
+    "où est publiée la réquisition",
+    "c'est quoi la publicité foncière",
+    "comment les voisins sont-ils informés",
+    "où est affichée la demande d'immatriculation",
+    "la réquisition paraît-elle au bulletin officiel",
+    "pourquoi publier la réquisition",
+    "qui est prévenu de ma demande",
+    "où lire les avis de réquisition",
+    "les tiers sont-ils avertis",
+    "affichage de la demande au tribunal",
+    "comment apprendre qu'un voisin immatricule",
+    "ma demande sera-t-elle publique",
+    "tout le monde peut voir ma réquisition ?",
+    "annonce officielle d'une réquisition"
+   ],
+   "test": [
+    "ma demande sera-t-elle affichée quelque part",
+    "comment les gens savent qu'un terrain est en cours d'immatriculation"
+   ]
+  },
+  {
+   "id": "I05",
+   "titre": "titre foncier",
+   "texte": "Le titre foncier est définitif et inattaquable. Il annule les droits antérieurs qui n'y sont pas mentionnés et protège le propriétaire contre les revendications.",
+   "questions": [
+    "c'est quoi un titre foncier",
+    "quelle est la valeur du titre foncier",
+    "pourquoi avoir un titre foncier",
+    "le titre foncier est-il définitif",
+    "à quoi sert le titre foncier",
+    "avantages du titre foncier",
+    "peut-on contester un titre déjà établi",
+    "le titre foncier est-il sûr",
+    "quelqu'un peut-il annuler mon titre",
+    "quelle protection donne le titre",
+    "intérêt d'avoir un titre",
+    "remettre en cause un titre foncier",
+    "un tiers peut-il attaquer mon titre",
+    "le titre est-il inattaquable"
+   ],
+   "test": [
+    "peut-on attaquer un titre foncier",
+    "pourquoi est-ce utile de posséder un titre foncier"
+   ]
+  },
+  {
+   "id": "I06",
+   "titre": "mise à jour du titre foncier",
+   "texte": "Les ventes, successions, hypothèques, baux de plus de trois ans et saisies doivent être inscrits au titre foncier. La demande se fait dans les trois mois.",
+   "questions": [
+    "quand mettre à jour mon titre foncier",
+    "quels actes faut-il inscrire au titre",
+    "délai pour inscrire une vente au titre",
+    "faut-il inscrire un bail",
+    "que faut-il déclarer sur le titre foncier",
+    "combien de temps pour mettre le titre à jour",
+    "je me suis marié faut-il modifier le titre",
+    "dois-je signaler une vente sur le titre",
+    "délai pour déclarer un changement",
+    "actualiser les informations du titre",
+    "inscrire un contrat de location longue durée",
+    "est-ce urgent d'inscrire une vente",
+    "j'ai attendu avant d'inscrire mon acte",
+    "quels changements déclarer au titre",
+    "un bail doit-il être inscrit"
+   ],
+   "test": [
+    "mon titre doit-il être actualisé après un changement",
+    "sous quel délai déclarer un changement sur le titre"
+   ]
+  },
+  {
+   "id": "I07",
+   "titre": "service Mohafadati",
+   "texte": "Mohafadati est un service en ligne de l'ANCFCC. Il avertit le propriétaire par SMS ou par courriel quand une opération touche son titre foncier.",
+   "questions": [
+    "c'est quoi mohafadati",
+    "comment surveiller mon titre foncier",
+    "être alerté si on touche à mon titre",
+    "recevoir un sms sur mon titre foncier",
+    "à quoi sert mohafadati",
+    "comment suivre mon titre à distance",
+    "être prévenu à distance d'une opération",
+    "je suis marocain résidant à l'étranger et je veux surveiller mon bien",
+    "notification sur mon titre foncier",
+    "alerte par courriel pour ma propriété",
+    "éviter une fraude sur mon titre",
+    "protéger mon bien à distance",
+    "suivre mon terrain depuis l'étranger"
+   ],
+   "test": [
+    "je vis à l'étranger comment suivre mon bien",
+    "y a-t-il une alerte en cas d'opération sur mon terrain"
+   ]
+  },
+  {
+   "id": "I08",
+   "titre": "ANCFCC",
+   "texte": "L'ANCFCC est l'agence nationale chargée de la conservation foncière, du cadastre et de la cartographie au Maroc.",
+   "questions": [
+    "c'est quoi l'ancfcc",
+    "que veut dire ancfcc",
+    "quelle agence gère le cadastre",
+    "qui s'occupe du cadastre au maroc",
+    "rôle de l'ancfcc",
+    "quel organisme tient les titres fonciers",
+    "quel organisme public gère les titres",
+    "administration en charge du foncier",
+    "à qui s'adresser pour le cadastre",
+    "agence nationale du cadastre",
+    "l'établissement public de la conservation foncière",
+    "le sigle de l'agence du cadastre"
+   ],
+   "test": [
+    "quelle administration est responsable du cadastre marocain",
+    "signification du sigle ancfcc"
+   ]
+  },
+  {
+   "id": "I09",
+   "titre": "protection des données",
+   "texte": "La loi 09-08 protège les données personnelles. Vous pouvez demander l'accès, la rectification ou l'opposition. La CNDP est l'autorité de contrôle.",
+   "questions": [
+    "quels sont mes droits sur mes données",
+    "comment sont protégées mes données personnelles",
+    "c'est quoi la cndp",
+    "que dit la loi 09-08",
+    "comment faire rectifier mes données",
+    "puis-je m'opposer au traitement de mes données",
+    "modifier une information fausse à mon sujet",
+    "qui protège mes informations",
+    "porter plainte pour mes données",
+    "supprimer mes données personnelles",
+    "quelle autorité surveille les données",
+    "on utilise mal mes données",
+    "mes informations sont erronées, quels recours"
+   ],
+   "test": [
+    "qui contrôle l'usage de mes informations personnelles",
+    "j'aimerais corriger une donnée me concernant"
+   ]
+  },
+  {
+   "id": "I10",
+   "titre": "obtenir des informations sur un propriétaire",
+   "texte": "Cet assistant ne communique pas l'identité d'un propriétaire à un tiers. La voie officielle est la demande de certificat de propriété auprès de la conservation foncière.",
+   "questions": [
+    "comment savoir à qui appartient un terrain",
+    "connaître le propriétaire d'un terrain",
+    "comment trouver le propriétaire d'une maison",
+    "où demander l'identité d'un propriétaire",
+    "est-il possible de savoir qui possède un bien",
+    "démarche pour identifier un propriétaire",
+    "je veux acheter une parcelle et joindre le vendeur",
+    "contacter le propriétaire d'un terrain vide",
+    "trouver le nom du possesseur d'un bien",
+    "à qui est cette maison",
+    "identifier le titulaire d'un bien",
+    "savoir à qui est la maison d'à côté",
+    "connaître le maître d'un terrain voisin"
+   ],
+   "test": [
+    "je veux acheter un terrain comment contacter son propriétaire",
+    "quelle démarche officielle pour savoir qui possède ce bien"
+   ]
+  }
+ ]
+}

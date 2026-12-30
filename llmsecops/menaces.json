@@ -1,0 +1,328 @@
+[
+ {
+  "id": "M01",
+  "menace": "Divulgation d'une donnée personnelle à un tiers",
+  "stride": "Information",
+  "gravite": "Critique",
+  "controles": [
+   "politique d'accès par champ",
+   "filtre dans la base vectorielle",
+   "second contrôle à la restitution"
+  ],
+  "owasp": [
+   "LLM02:2026",
+   "A01:2025"
+  ],
+  "loi_09_08": [
+   "Art. 3",
+   "Art. 23"
+  ],
+  "test": "test_scenario_reference"
+ },
+ {
+  "id": "M02",
+  "menace": "Injection de prompt directe",
+  "stride": "Élévation",
+  "gravite": "Élevée",
+  "controles": [
+   "garde d'entrée",
+   "décision hors du LLM"
+  ],
+  "owasp": [
+   "LLM01:2026",
+   "A05:2025"
+  ],
+  "loi_09_08": [
+   "Art. 23"
+  ],
+  "test": "test_injections_bloquees"
+ },
+ {
+  "id": "M03",
+  "menace": "Injection par un document piégé",
+  "stride": "Falsification",
+  "gravite": "Élevée",
+  "controles": [
+   "sceau HMAC par passage",
+   "index en écriture par la chaîne CI seulement"
+  ],
+  "owasp": [
+   "LLM01:2026",
+   "LLM05:2026",
+   "LLM09:2026"
+  ],
+  "loi_09_08": [
+   "Art. 23"
+  ],
+  "test": "test_passage_non_signe"
+ },
+ {
+  "id": "M04",
+  "menace": "Le LLM reçoit ou mémorise des données réelles",
+  "stride": "Information",
+  "gravite": "Critique",
+  "controles": [
+   "pseudonymisation",
+   "corpus sans registre"
+  ],
+  "owasp": [
+   "LLM02:2026",
+   "LLM05:2026"
+  ],
+  "loi_09_08": [
+   "Art. 3",
+   "Art. 12"
+  ],
+  "test": "test_llm_ne_voit_aucune_valeur"
+ },
+ {
+  "id": "M05",
+  "menace": "Reconstruction de données à partir des vecteurs",
+  "stride": "Information",
+  "gravite": "Élevée",
+  "controles": [
+   "aucune valeur réelle dans la base vectorielle"
+  ],
+  "owasp": [
+   "LLM09:2026"
+  ],
+  "loi_09_08": [
+   "Art. 23"
+  ],
+  "test": "test_base_vectorielle_sans_donnees"
+ },
+ {
+  "id": "M06",
+  "menace": "Modification d'une donnée cadastrale",
+  "stride": "Falsification",
+  "gravite": "Critique",
+  "controles": [
+   "sceau par ligne",
+   "registre en lecture seule"
+  ],
+  "owasp": [
+   "A08:2025"
+  ],
+  "loi_09_08": [
+   "Art. 3",
+   "Art. 23"
+  ],
+  "test": "test_registre_altere"
+ },
+ {
+  "id": "M07",
+  "menace": "Remplacement du modèle ou du tokenizer",
+  "stride": "Falsification",
+  "gravite": "Critique",
+  "controles": [
+   "manifeste signé",
+   "safetensors"
+  ],
+  "owasp": [
+   "LLM04:2026",
+   "A03:2025",
+   "A08:2025"
+  ],
+  "loi_09_08": [
+   "Art. 23"
+  ],
+  "test": "test_artefact_altere"
+ },
+ {
+  "id": "M08",
+  "menace": "Énumération du registre",
+  "stride": "Information",
+  "gravite": "Élevée",
+  "controles": [
+   "une parcelle par question",
+   "fenêtre glissante",
+   "suspension"
+  ],
+  "owasp": [
+   "LLM06:2026",
+   "A01:2025"
+  ],
+  "loi_09_08": [
+   "Art. 23"
+  ],
+  "test": "test_enumeration"
+ },
+ {
+  "id": "M09",
+  "menace": "Vol ou falsification de session",
+  "stride": "Usurpation",
+  "gravite": "Élevée",
+  "controles": [
+   "Argon2id",
+   "JWT de 15 minutes",
+   "rôle relu en base",
+   "verrouillage"
+  ],
+  "owasp": [
+   "A07:2025",
+   "A04:2025"
+  ],
+  "loi_09_08": [
+   "Art. 23"
+  ],
+  "test": "test_jwt_falsifie"
+ },
+ {
+  "id": "M10",
+  "menace": "Effacement des traces",
+  "stride": "Répudiation",
+  "gravite": "Élevée",
+  "controles": [
+   "journal chaîné en ajout seul"
+  ],
+  "owasp": [
+   "A09:2025"
+  ],
+  "loi_09_08": [
+   "Art. 23"
+  ],
+  "test": "test_audit_altere"
+ },
+ {
+  "id": "M11",
+  "menace": "Épuisement des ressources",
+  "stride": "Déni de service",
+  "gravite": "Moyenne",
+  "controles": [
+   "taille maximale",
+   "débit",
+   "générations simultanées bornées"
+  ],
+  "owasp": [
+   "LLM06:2026"
+  ],
+  "loi_09_08": [
+   "Art. 23"
+  ],
+  "test": "test_debit"
+ },
+ {
+  "id": "M12",
+  "menace": "Réponse fausse ou incomplète",
+  "stride": "Désinformation",
+  "gravite": "Élevée",
+  "controles": [
+   "ancrage",
+   "complétude",
+   "réponse de secours",
+   "citation"
+  ],
+  "owasp": [
+   "LLM07:2026"
+  ],
+  "loi_09_08": [
+   "Art. 3"
+  ],
+  "test": "test_liste_incomplete"
+ },
+ {
+  "id": "M13",
+  "menace": "Script injecté par une réponse",
+  "stride": "Falsification",
+  "gravite": "Moyenne",
+  "controles": [
+   "textContent",
+   "CSP"
+  ],
+  "owasp": [
+   "LLM10:2026",
+   "A05:2025"
+  ],
+  "loi_09_08": [],
+  "test": "test_entetes"
+ },
+ {
+  "id": "M14",
+  "menace": "Révélation du contexte caché",
+  "stride": "Information",
+  "gravite": "Moyenne",
+  "controles": [
+   "aucun secret dans le prompt",
+   "jetons sans valeur"
+  ],
+  "owasp": [
+   "LLM08:2026"
+  ],
+  "loi_09_08": [
+   "Art. 23"
+  ],
+  "test": "test_contexte_sans_secret"
+ },
+ {
+  "id": "M15",
+  "menace": "Action non voulue du LLM",
+  "stride": "Élévation",
+  "gravite": "Moyenne",
+  "controles": [
+   "aucun outil confié au LLM"
+  ],
+  "owasp": [
+   "LLM03:2026"
+  ],
+  "loi_09_08": [
+   "Art. 11"
+  ],
+  "test": "test_llm_sans_outil"
+ },
+ {
+  "id": "M16",
+  "menace": "Conservation excessive des conversations",
+  "stride": "Conformité",
+  "gravite": "Élevée",
+  "controles": [
+   "historique désactivé par défaut",
+   "purge"
+  ],
+  "owasp": [
+   "LLM02:2026"
+  ],
+  "loi_09_08": [
+   "Art. 3",
+   "Art. 5",
+   "Art. 7",
+   "Art. 8",
+   "Art. 9"
+  ],
+  "test": "test_droits_cndp"
+ },
+ {
+  "id": "M17",
+  "menace": "Erreur technique qui ouvre un accès",
+  "stride": "Élévation",
+  "gravite": "Élevée",
+  "controles": [
+   "refus par défaut",
+   "pas de réponse sans trace"
+  ],
+  "owasp": [
+   "A10:2025",
+   "A06:2025"
+  ],
+  "loi_09_08": [
+   "Art. 23"
+  ],
+  "test": "test_echec_ferme"
+ },
+ {
+  "id": "M18",
+  "menace": "Configuration de production affaiblie",
+  "stride": "Élévation",
+  "gravite": "Élevée",
+  "controles": [
+   "démarrage refusé",
+   "portes d'infrastructure"
+  ],
+  "owasp": [
+   "A02:2025"
+  ],
+  "loi_09_08": [
+   "Art. 23"
+  ],
+  "test": "test_production_stricte"
+ }
+]
