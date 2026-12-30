@@ -1,0 +1,10 @@
+groups:
+  - name: llmsecops
+    rules:
+      - {alert: InjectionsRepetees, expr: 'increase(cadastre_alertes_total{regle="injections_repetees"}[10m]) > 0', labels: {severite: critique}, annotations: {resume: "Tentatives d'injection répétées par un même compte", action: "docs/INCIDENT.md#injection"}}
+      - {alert: EnumerationRegistre, expr: 'increase(cadastre_alertes_total{regle="enumeration_parcelles"}[10m]) > 0', labels: {severite: elevee}, annotations: {resume: "Un compte parcourt le registre", action: "docs/INCIDENT.md#enumeration"}}
+      - {alert: ParcellePiege, expr: 'increase(cadastre_alertes_total{regle="parcelle_piege"}[10m]) > 0', labels: {severite: critique}, annotations: {resume: "Une parcelle piège a été demandée", action: "docs/INCIDENT.md#enumeration"}}
+      - {alert: PassageNonSigne, expr: 'increase(cadastre_alertes_total{regle="passage_non_signe"}[10m]) > 0', labels: {severite: critique}, annotations: {resume: "Document non signé dans la base vectorielle", action: "docs/INCIDENT.md#empoisonnement"}}
+      - {alert: IntegriteRegistre, expr: 'increase(cadastre_alertes_total{regle="integrite_registre"}[10m]) > 0', labels: {severite: critique}, annotations: {resume: "Une ligne du registre a été modifiée", action: "docs/INCIDENT.md#integrite"}}
+      - {alert: SecoursFrequent, expr: 'sum(rate(cadastre_gardes_total{garde="sortie"}[30m])) / sum(rate(cadastre_requetes_total{statut=~"ok|partiel"}[30m])) > 0.5', for: 15m, labels: {severite: moyenne}, annotations: {resume: "Le LLM échoue souvent au contrôle de sortie", action: "docs/INCIDENT.md#derive"}}
+      - {alert: ServiceIndisponible, expr: 'up{job="cadastre"} == 0', for: 2m, labels: {severite: critique}, annotations: {resume: "L'API ne répond plus", action: "docs/INCIDENT.md"}}

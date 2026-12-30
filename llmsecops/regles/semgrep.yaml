@@ -1,0 +1,27 @@
+rules:
+  - id: llm-sortie-html
+    languages: [javascript]
+    severity: ERROR
+    message: "OWASP LLM10 : la réponse du LLM ne doit jamais être insérée comme du HTML"
+    pattern-either: [{pattern: "$X.innerHTML = $Y"}, {pattern: "$X.outerHTML = $Y"}, {pattern: "document.write(...)"}, {pattern: "$X.insertAdjacentHTML(...)"}]
+  - id: llm-execution-dynamique
+    languages: [python]
+    severity: ERROR
+    message: "OWASP LLM03 / LLM10 : pas d'exécution dynamique"
+    pattern-either: [{pattern: "eval(...)"}, {pattern: "exec(...)"}, {pattern: "os.system(...)"}, {pattern: "subprocess.$F(..., shell=True, ...)"}]
+  - id: modele-pickle
+    languages: [python]
+    severity: ERROR
+    message: "OWASP LLM04 : pickle exécute du code au chargement, utilisez safetensors"
+    pattern-either: [{pattern: "torch.load(...)"}, {pattern: "pickle.load(...)"}, {pattern: "pickle.loads(...)"}, {pattern: "joblib.load(...)"}]
+  - id: sql-assemble
+    languages: [python]
+    severity: ERROR
+    message: "OWASP A05 : requête SQL assemblée avec une valeur"
+    pattern-either: [{pattern: '$C.execute(f"...{$X}...", ...)'}, {pattern: '$C.execute("..." + $X, ...)'}, {pattern: '$C.execute("..." % $X, ...)'}]
+  - id: revelation-hors-chaine
+    languages: [python]
+    severity: ERROR
+    message: "Loi 09-08 art. 23 : une donnée du coffre ne se déchiffre que dans la chaîne contrôlée"
+    paths: {include: ["/app"], exclude: ["/app/chaine.py", "/app/registre.py", "/app/main.py"]}
+    pattern-either: [{pattern: "$X.reveler(...)"}, {pattern: "$X.dechiffrer(...)"}]

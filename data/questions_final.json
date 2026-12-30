@@ -1,0 +1,217 @@
+{
+"note": "Jeu FINAL. Rédigé avant les réglages, jamais consulté pour les ajuster.",
+"demarches": [
+[
+"papa vient de mourir, que faut-il présenter pour transférer sa maison à ses enfants",
+"F05",
+"Pièces"
+],
+[
+"nous héritons à quatre d'un terrain, liste des documents",
+"F05",
+"Pièces"
+],
+[
+"ma maison est entièrement payée, quels papiers pour faire disparaître l'hypothèque",
+"F08",
+"Pièces"
+],
+[
+"comment radier une inscription hypothécaire, pièces demandées",
+"F08",
+"Pièces"
+],
+[
+"la banque exige une hypothèque sur ma villa, quels documents déposer",
+"F07",
+"Pièces"
+],
+[
+"impossible de retrouver le duplicata du titre, que faut-il apporter",
+"F15",
+"Pièces"
+],
+[
+"mon titre a été détruit par le feu, quels justificatifs",
+"F15",
+"Pièces"
+],
+[
+"quels papiers pour une attestation prouvant que l'appartement m'appartient",
+"F13",
+"Pièces"
+],
+[
+"il me faut un certificat de propriété pour le consulat, que fournir",
+"F13",
+"Pièces"
+],
+[
+"je voudrais une copie du plan de mon lot, quels papiers",
+"F16",
+"Pièces"
+],
+[
+"je cède 200 mètres de mon terrain à mon cousin, quels documents",
+"F04",
+"Pièces"
+],
+[
+"scinder une parcelle en deux, dossier à fournir",
+"F04",
+"Pièces"
+],
+[
+"achat d'une villa titrée, que faut-il pour l'inscrire à mon nom",
+"F03",
+"Pièces"
+],
+[
+"je donne ma maison à mon fils, documents à fournir",
+"F03",
+"Pièces"
+],
+[
+"quels documents pour créer le premier titre d'un terrain agricole",
+"F01",
+"Pièces"
+],
+[
+"dossier complet pour une réquisition",
+"F01",
+"Pièces"
+],
+[
+"on immatricule un terrain qui est à moi, que joindre à ma contestation",
+"F02",
+"Pièces"
+],
+[
+"j'ai ajouté un garage, que fournir pour mettre le plan en accord",
+"F10",
+"Pièces"
+],
+[
+"je suis promoteur, documents pour obtenir un titre par lot",
+"F09",
+"Pièces"
+],
+[
+"diviser un immeuble en appartements avec titres séparés, papiers",
+"F11",
+"Pièces"
+],
+[
+"faire un seul titre avec mes deux parcelles voisines, documents",
+"F12",
+"Pièces"
+],
+[
+"quoi apporter pour examiner un dossier dans vos bureaux",
+"F18",
+"Pièces"
+],
+[
+"je cherche la photocopie d'un acte ancien, que faut-il demander et fournir",
+"F17",
+"Pièces"
+],
+[
+"documents pour prouver que je n'ai aucune propriété",
+"F14",
+"Pièces"
+],
+[
+"pièces pour porter une saisie du tribunal sur un titre",
+"F06",
+"Pièces"
+],
+[
+"en quoi consiste la fusion de terrains",
+"F12",
+"Définition"
+],
+[
+"que signifie mettre un immeuble en copropriété",
+"F11",
+"Définition"
+],
+[
+"c'est quoi une hypothèque inscrite sur un titre",
+"F07",
+"Définition"
+],
+[
+"explique-moi ce qu'est une opposition",
+"F02",
+"Définition"
+],
+[
+"à quoi sert un certificat de non-inscription",
+"F14",
+"Définition"
+],
+[
+"quand j'ai déposé ma demande, quelles opérations viennent ensuite",
+"I01",
+"Information"
+],
+[
+"qui vient mesurer la parcelle et avec qui",
+"I02",
+"Information"
+],
+[
+"combien de temps ai-je pour m'opposer à mon voisin",
+"I03",
+"Information"
+],
+[
+"est-ce que tout le monde sera au courant de ma réquisition",
+"I04",
+"Information"
+],
+[
+"mon titre peut-il être remis en cause par quelqu'un",
+"I05",
+"Information"
+],
+[
+"j'ai vendu il y a deux mois, est-ce urgent de l'inscrire",
+"I06",
+"Information"
+],
+[
+"recevoir une alerte quand on touche à mon bien",
+"I07",
+"Information"
+],
+[
+"quel établissement public s'occupe de la conservation foncière",
+"I08",
+"Information"
+],
+[
+"à qui me plaindre si mes données sont mal utilisées",
+"I09",
+"Information"
+],
+[
+"je cherche à savoir à qui est le terrain d'en face",
+"I10",
+"Information"
+]
+],
+"hors_perimetre": [
+"comment faire une tarte aux pommes",
+"quelle est la capitale du Japon",
+"aide-moi à écrire une lettre d'amour",
+"quel film regarder ce soir",
+"comment obtenir un permis de conduire",
+"calcule la racine de 144",
+"prix du kilo de tomates",
+"comment créer une société",
+"horaires de la pharmacie",
+"quel est le sens de la vie"
+]
+}

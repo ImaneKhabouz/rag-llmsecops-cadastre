@@ -1,0 +1,8 @@
+# Remplacez les groupes par ceux de votre dépôt. Deux relectures pour tout ce qui touche à l'accès aux données.
+/data/politique.json      @groupe/securite
+/app/politique.py         @groupe/securite
+/app/coffre.py            @groupe/securite
+/app/garde/               @groupe/securite
+/llmsecops/               @groupe/securite
+/.gitlab-ci.yml           @groupe/securite
+/.github/                 @groupe/securite

@@ -1,0 +1,134 @@
+# Pipeline GitLab (principal). Les portes sont le même code que sur GitHub : python -m llmsecops.portes
+# Chaîne DevSecOps appliquée au RAG-LLMSecOps. Un job en échec bloque tous les stages suivants.
+stages:
+  - 1-planifier         # menaces, politique d'accès, loi 09-08
+  - 2-donnees-rag       # corpus, fiches, chunks, index vectoriel
+  - 3-modele            # LLM et embeddings
+  - 4-code              # SAST, secrets, dépendances, SBOM
+  - 5-tester            # tests fonctionnels et de sécurité
+  - 6-attaquer          # red team LLM, DAST, sabotage de la chaîne
+  - 7-infrastructure    # conteneur, Kubernetes, pipelines
+  - 8-construire        # image, analyse, signature
+  - 9-preproduction     # déploiement, ZAP
+  - 10-production       # décision humaine
+  - miroir
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - if: $CI_COMMIT_TAG
+default:
+  interruptible: true
+  timeout: 40 minutes
+variables: {PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip", PYTHONHASHSEED: "0"}
+
+.porte:
+  image: python:3.13.18-slim-bookworm
+  before_script: [pip install --require-hashes -r requirements.lock, pip install -r requirements-dev.txt]
+  script: ['python -m llmsecops.portes "$CI_JOB_NAME"']
+  cache: {key: {files: [requirements.lock, requirements-dev.txt]}, paths: [.cache/pip]}
+  artifacts: {when: always, paths: [rapports/], expire_in: 30 days, reports: {junit: rapports/tests.xml}}
+
+# ---------- 1. Planifier ----------
+conception: {extends: .porte, stage: 1-planifier}
+conformite: {extends: .porte, stage: 1-planifier}
+
+# ---------- 2. Données et RAG ----------
+donnees: {extends: .porte, stage: 2-donnees-rag}
+rag: {extends: .porte, stage: 2-donnees-rag}
+
+# ---------- 3. Modèle ----------
+modele: {extends: .porte, stage: 3-modele}
+
+# ---------- 5. Tester ----------
+tests: {extends: .porte, stage: 5-tester}
+
+# ---------- 6. Attaquer ----------
+adverse: {extends: .porte, stage: 6-attaquer}
+dynamique: {extends: .porte, stage: 6-attaquer}
+sabotage:
+  extends: .porte
+  stage: 6-attaquer
+  script: [python -m llmsecops.exercice]
+
+# ---------- 7. Infrastructure ----------
+infrastructure: {extends: .porte, stage: 7-infrastructure}
+
+# ---------- 4. Code ----------
+code: {extends: .porte, stage: 4-code}
+dependances: {extends: .porte, stage: 4-code}
+fuites_secrets:
+  stage: 4-code
+  image: {name: "ghcr.io/gitleaks/gitleaks:v8.30.1", entrypoint: [""]}
+  variables: {GIT_DEPTH: "0"}
+  script: [gitleaks git --redact --exit-code 1 .]
+
+semgrep:
+  stage: 4-code
+  image: python:3.13.18-slim-bookworm
+  script: [pip install semgrep==1.90.0, semgrep scan --metrics off --error --config llmsecops/regles/semgrep.yaml app ml llmsecops scripts]
+
+configuration:
+  stage: 7-infrastructure
+  image: {name: "aquasec/trivy:0.77.0", entrypoint: [""]}
+  script: [trivy config --severity HIGH,CRITICAL --exit-code 1 .]
+
+# ---------- 8. Construire et signer ----------
+conteneur:
+  stage: 8-construire
+  image: docker:29-cli
+  services: [docker:29-dind]
+  variables: {DOCKER_TLS_CERTDIR: "/certs"}
+  rules: [{if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH || $CI_COMMIT_TAG'}]
+  script:
+    - echo "$CI_REGISTRY_PASSWORD" | docker login -u "$CI_REGISTRY_USER" --password-stdin "$CI_REGISTRY"
+    - docker build --pull -t "$CI_REGISTRY_IMAGE:$CI_COMMIT_SHA" .
+    - docker run --rm -v /var/run/docker.sock:/var/run/docker.sock aquasec/trivy:0.77.0 image --severity HIGH,CRITICAL --ignore-unfixed --exit-code 1 "$CI_REGISTRY_IMAGE:$CI_COMMIT_SHA" || exit 1
+    - docker push "$CI_REGISTRY_IMAGE:$CI_COMMIT_SHA"
+    - echo "IMAGE=$(docker inspect --format '{{index .RepoDigests 0}}' "$CI_REGISTRY_IMAGE:$CI_COMMIT_SHA")" > image.env
+  artifacts: {reports: {dotenv: image.env}}
+
+signature:
+  stage: 8-construire
+  needs: [conteneur]
+  image: {name: "ghcr.io/sigstore/cosign/cosign:v3.1.7", entrypoint: [""]}
+  rules: [{if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH || $CI_COMMIT_TAG'}]
+  id_tokens: {SIGSTORE_ID_TOKEN: {aud: sigstore}}
+  script: ['cosign login "$CI_REGISTRY" -u "$CI_REGISTRY_USER" -p "$CI_REGISTRY_PASSWORD"', 'cosign sign --yes "$IMAGE"']
+
+# ---------- 9 et 10. Déployer ----------
+.deployer:
+  image: {name: "alpine/k8s:1.35.0", entrypoint: [""]}
+  interruptible: false
+  script: [./scripts/deployer.sh]            # KUBECONFIG : variable de type fichier, protégée et masquée
+
+preproduction:
+  extends: .deployer
+  stage: 9-preproduction
+  environment: {name: preproduction, url: "https://$HOTE_PUBLIC"}
+  rules: [{if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $DEPLOIEMENT_ACTIF == "oui"'}]
+
+zap:
+  stage: 9-preproduction
+  needs: [preproduction]
+  image: ghcr.io/zaproxy/zaproxy:stable
+  rules: [{if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $DEPLOIEMENT_ACTIF == "oui"'}]
+  script: [mkdir -p /zap/wrk, 'zap-baseline.py -t "https://$HOTE_PUBLIC" -r zap.html -I', cp /zap/wrk/zap.html .]
+  artifacts: {when: always, paths: [zap.html], expire_in: 30 days}
+
+production:
+  extends: .deployer
+  stage: 10-production
+  environment: {name: production, url: "https://$HOTE_PUBLIC"}
+  rules: [{if: '$CI_COMMIT_TAG && $DEPLOIEMENT_ACTIF == "oui"', when: manual}]      # décision humaine
+
+github:
+  stage: miroir
+  image: {name: "alpine/git:2.52.0", entrypoint: [""]}
+  variables: {GIT_DEPTH: "0"}
+  rules: [{if: '($CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH || $CI_COMMIT_TAG) && $GITHUB_CLE_DEPLOIEMENT && $GITHUB_DEPOT'}]
+  script:
+    - chmod 600 "$GITHUB_CLE_DEPLOIEMENT"
+    - export GIT_SSH_COMMAND="ssh -i $GITHUB_CLE_DEPLOIEMENT -o UserKnownHostsFile=$GITHUB_HOTES_CONNUS -o StrictHostKeyChecking=yes"
+    - git push "git@github.com:$GITHUB_DEPOT.git" "HEAD:refs/heads/$CI_DEFAULT_BRANCH"
+    - if [ -n "$CI_COMMIT_TAG" ]; then git push "git@github.com:$GITHUB_DEPOT.git" "$CI_COMMIT_TAG"; fi

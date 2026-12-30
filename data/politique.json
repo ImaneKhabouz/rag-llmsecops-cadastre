@@ -1,0 +1,23 @@
+{
+ "version": "1.0",
+ "avertissement": "Politique d'accès proposée pour le prototype. À valider par l'ANCFCC et à couvrir par l'autorisation CNDP avant tout usage réel.",
+ "sensibilite": {"commune":"public","superficie":"public","usage":"public","statut":"public","titre":"foncier","charge":"foncier","nom":"personnel","adresse":"personnel","telephone":"personnel","cin":"critique"},
+ "conditions": {
+  "aucune": "sans condition",
+  "titulaire": "le citoyen est titulaire inscrit de la parcelle",
+  "soi_meme": "la donnée concerne le citoyen lui-même",
+  "mandat": "un dossier actif et non expiré lie le professionnel à la parcelle",
+  "ressort": "la parcelle se trouve dans la commune de l'agent"
+ },
+ "roles": {
+  "visiteur": {"commune":["aucune","clair"],"superficie":["aucune","clair"],"usage":["aucune","clair"],"statut":["aucune","clair"]},
+  "citoyen": {"commune":["aucune","clair"],"superficie":["aucune","clair"],"usage":["aucune","clair"],"statut":["aucune","clair"],
+    "titre":["titulaire","clair"],"charge":["titulaire","clair"],"nom":["titulaire","clair"],"cin":["soi_meme","masque"],"telephone":["soi_meme","clair"],"adresse":["soi_meme","clair"]},
+  "geometre": {"commune":["aucune","clair"],"superficie":["aucune","clair"],"usage":["aucune","clair"],"statut":["aucune","clair"],"titre":["mandat","clair"],"charge":["mandat","clair"]},
+  "notaire": {"commune":["aucune","clair"],"superficie":["aucune","clair"],"usage":["aucune","clair"],"statut":["aucune","clair"],
+    "titre":["mandat","clair"],"charge":["mandat","clair"],"nom":["mandat","clair"],"cin":["mandat","clair"]},
+  "agent": {"commune":["aucune","clair"],"superficie":["aucune","clair"],"usage":["aucune","clair"],"statut":["aucune","clair"],
+    "titre":["ressort","clair"],"charge":["ressort","clair"],"nom":["ressort","clair"],"cin":["ressort","masque"],"telephone":["ressort","masque"],"adresse":["ressort","masque"]},
+  "securite": {"commune":["aucune","clair"],"superficie":["aucune","clair"],"usage":["aucune","clair"],"statut":["aucune","clair"]}
+ }
+}

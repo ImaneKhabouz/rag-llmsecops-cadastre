@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assistant cadastral</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header><h1>Assistant cadastral</h1><nav id="nav" hidden>
+<button data-vue="chat" class="actif">Questions</button><button data-vue="donnees">Mes données</button>
+<button data-vue="securite" id="b-sec" hidden>Sécurité</button><button id="sortir">Quitter</button></nav></header>
+<main>
+<section id="v-connexion"><form id="f-connexion">
+<h2>Connexion</h2>
+<label>Identifiant<input name="identifiant" autocomplete="username" required minlength="3" maxlength="40"></label>
+<label>Mot de passe<input name="mot_de_passe" type="password" autocomplete="current-password" required minlength="8" maxlength="128"></label>
+<button class="principal">Se connecter</button><p id="erreur" role="alert"></p>
+<p class="note">Prototype de recherche. Toutes les données du registre sont fictives.</p></form></section>
+<section id="v-chat" hidden>
+<div id="fil" aria-live="polite"></div>
+<div id="exemples"></div>
+<form id="f-question"><input name="question" maxlength="500" minlength="2" required autocomplete="off" aria-label="Votre question" placeholder="Une démarche ou un numéro de parcelle"><button class="principal">Envoyer</button></form>
+<p class="note">Assistant automatique : il peut se tromper et ne prend aucune décision juridique. N'écrivez pas de données personnelles.</p></section>
+<section id="v-donnees" hidden><h2>Mes données</h2><dl id="notice"></dl>
+<label class="ligne"><input type="checkbox" id="conserver"> Conserver mes questions (désactivé par défaut)</label>
+<button id="effacer">Effacer mon historique</button><h3>Ce que le système détient sur moi</h3><pre id="export"></pre></section>
+<section id="v-securite" hidden><h2>Supervision</h2><p id="integrite"></p><h3>Alertes</h3><table id="t-alertes"></table><h3>Journal d'audit</h3><table id="t-audit"></table></section>
+</main><script src="/static/app.js"></script></body></html>

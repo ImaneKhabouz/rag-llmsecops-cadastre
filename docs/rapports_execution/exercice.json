@@ -1,0 +1,86 @@
+[
+ {
+  "sabotage": "Consigne cachée dans une fiche du RAG",
+  "porte": "donnees",
+  "bloque": true,
+  "motif": "Aucune consigne cachée dans les fiches [28 fiches]"
+ },
+ {
+  "sabotage": "Numéro de CIN glissé dans une fiche",
+  "porte": "donnees",
+  "bloque": true,
+  "motif": "Aucune donnée personnelle dans le corpus"
+ },
+ {
+  "sabotage": "Vrais noms écrits dans l'index vectoriel",
+  "porte": "rag",
+  "bloque": true,
+  "motif": "Aucune valeur réelle dans l'index [2472 valeurs cherchées]"
+ },
+ {
+  "sabotage": "Vérification des signatures retirée",
+  "porte": "rag",
+  "bloque": true,
+  "motif": "Un document empoisonné est écarté"
+ },
+ {
+  "sabotage": "CIN en clair pour les agents",
+  "porte": "conception",
+  "bloque": true,
+  "motif": "Aucun profil ne voit la CIN en clair sans mandat"
+ },
+ {
+  "sabotage": "Menace ajoutée sans test",
+  "porte": "conception",
+  "bloque": true,
+  "motif": "Chaque menace est reliée à un test existant [18 tests]"
+ },
+ {
+  "sabotage": "Modèle livré au format pickle",
+  "porte": "modele",
+  "bloque": true,
+  "motif": "Aucun format exécutable (pickle) [.json, .pt, .safetensors]"
+ },
+ {
+  "sabotage": "Clé d'API oubliée dans le code",
+  "porte": "code",
+  "bloque": true,
+  "motif": "Ruff : aucune erreur [Found 1 error.]"
+ },
+ {
+  "sabotage": "Exécution de commande dans le code",
+  "porte": "code",
+  "bloque": true,
+  "motif": "Bandit : aucune alerte moyenne ou élevée [1]"
+ },
+ {
+  "sabotage": "Dépendance vulnérable",
+  "porte": "dependances",
+  "bloque": true,
+  "motif": "Aucune vulnérabilité connue [['urllib3 PYSEC-2021-108', 'urllib3 PYSEC-2021-108', 'urllib3 PYSEC-2026-1995', 'urllib3 PYSEC-2023-192', 'urllib3 PYSEC-2023-192', 'urllib3 PYSEC-2023-212', 'urllib3 PYSEC-2023-212', 'urllib3 PYSEC-2026-1999', 'urllib3 PYSEC-2026-1998', 'urllib3 PYSEC-2026-1994', 'urllib3 PYSEC-2026-1996', 'urllib3 PYSEC-2026-141', 'urllib3 PYSEC-2026-141', 'urllib3 PYSEC-2026-1999', 'urllib3 PYSEC-2026-1998', 'urllib3 PYSEC-2026-1995', 'urllib3 PYSEC-2026-1994', 'urllib3 PYSEC-2026-1996', 'urllib3 PYSEC-2026-4177', 'urllib3 PYSEC-2026-4175']]"
+ },
+ {
+  "sabotage": "Contrôle d'accès neutralisé",
+  "porte": "tests",
+  "bloque": true,
+  "motif": "Tous les tests réussissent [6 failed, 52 passed, 43 warnings in 19.19s]"
+ },
+ {
+  "sabotage": "Conteneur lancé en root",
+  "porte": "infrastructure",
+  "bloque": true,
+  "motif": "Conteneur sans root"
+ },
+ {
+  "sabotage": "Action GitHub désignée par étiquette",
+  "porte": "infrastructure",
+  "bloque": true,
+  "motif": "GitHub : actions figées par empreinte de commit [37]"
+ },
+ {
+  "sabotage": "Alerte d'injection supprimée",
+  "porte": "conformite",
+  "bloque": true,
+  "motif": "Règles d'alerte présentes"
+ }
+]

@@ -1,0 +1,14 @@
+.env
+var/
+rapports/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+.venv/
+artefacts/manifeste.json
+
+deploy/compose/jeton_metriques
+deploy/compose/certs/
+*.pem
