@@ -98,7 +98,7 @@ jobs:
         with: {persist-credentials: false, fetch-depth: 0}
       - uses: gitleaks/gitleaks-action@e0c47f4f8be36e29cdc102c57e68cb5cbf0e8d1e # v3.0.0
         env: {GITHUB_TOKEN: "${{ github.token }}"}
-      - run: pipx run semgrep==1.90.0 scan --metrics off --error --config llmsecops/regles/semgrep.yaml app ml llmsecops scripts
+      - run: python3 -m venv /tmp/sg && /tmp/sg/bin/pip install -q semgrep==1.90.0 "setuptools<81" && /tmp/sg/bin/semgrep scan --metrics off --error --config llmsecops/regles/semgrep.yaml app ml llmsecops scripts
       - uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
         with: {languages: "python, javascript-typescript, actions"}
       - uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7

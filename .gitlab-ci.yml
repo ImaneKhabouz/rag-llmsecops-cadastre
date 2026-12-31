@@ -66,7 +66,7 @@ fuites_secrets:
 semgrep:
   stage: 4-code
   image: python:3.13.18-slim-bookworm
-  script: [pip install semgrep==1.90.0, semgrep scan --metrics off --error --config llmsecops/regles/semgrep.yaml app ml llmsecops scripts]
+  script: [pip install semgrep==1.90.0 "setuptools<81", semgrep scan --metrics off --error --config llmsecops/regles/semgrep.yaml app ml llmsecops scripts]
 
 configuration:
   stage: 7-infrastructure
