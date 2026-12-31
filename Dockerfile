@@ -1,11 +1,11 @@
 # Étape 1 : dépendances figées et vérifiées par empreinte
-FROM python:3.13.18-slim-bookworm AS dependances
+FROM python:3.15.3-slim-bookworm AS dependances
 WORKDIR /construction
 COPY requirements.lock .
 RUN python -m venv /venv && /venv/bin/pip install --no-cache-dir --require-hashes -r requirements.lock
 
 # Étape 2 : image finale minimale, sans outil de construction, sans root
-FROM python:3.13.18-slim-bookworm
+FROM python:3.15.3-slim-bookworm
 ENV PATH=/venv/bin:$PATH PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 APP_ENV=production DOSSIER_DONNEES=/donnees DOSSIER_ARTEFACTS=/artefacts
 RUN groupadd --gid 10001 cadastre && useradd --uid 10001 --gid 10001 --no-create-home --shell /usr/sbin/nologin cadastre \
  && install -d -o 10001 -g 10001 /donnees /artefacts
